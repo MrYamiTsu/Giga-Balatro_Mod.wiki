@@ -34,8 +34,7 @@ if card:get_seal() and G.P_SEALS[card:get_seal()].giga_data and
 end
 ```
 
-Notes:
-
+Notes :
 Your code should always check if giga_data exists before using it.
 
 
@@ -63,3 +62,20 @@ Usage :
 _String_
 
 Stores the key for the seal’s upgrade.
+
+Implementation :
+```
+SMODS.Enhancement{
+    key = 'your_custom_seal'
+    giga_data = {
+        seal_upgrade = 'key_of_what_it_can_be_upgraded'
+    }
+    ...
+```
+Usage :
+```
+...:set_seal(G.P_SEALS[selected_card:get_seal()].giga_data.seal_upgrade, true)
+```
+
+Note :
+When using it, you should set the second argument to true and place it the entire thing in an event. Doing this makes animation smooth.
