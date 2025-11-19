@@ -14,7 +14,7 @@ _Boolean_
 Indicates whether the card (seal, enhancement, or any item using giga_data) has been upgraded.
 
 Implementation :
-```
+```lua
 SMODS.Enhancement{
     key = 'your_custom_enhancement'
     giga_data = {
@@ -23,7 +23,7 @@ SMODS.Enhancement{
     ...
 ```
 Usage :
-```
+```lua
 if card.config.center_key and G.P_CENTERS[card.config.center_key].giga_data and
    G.P_CENTERS[card.config.center_key].giga_data.is_upgraded then
     --for enhancement
@@ -44,7 +44,7 @@ _String_
 Stores the key for the enhancement’s upgrade.
 
 Implementation :
-```
+```lua
 SMODS.Enhancement{
     key = 'your_custom_enhancement'
     giga_data = {
@@ -53,7 +53,7 @@ SMODS.Enhancement{
     ...
 ```
 Usage :
-```
+```lua
 ...:set_ability(G.P_CENTERS[selected_card.config.center_key].giga_data.enh_upgrade)
 ```
 
@@ -64,7 +64,7 @@ _String_
 Stores the key for the seal’s upgrade.
 
 Implementation :
-```
+```lua
 SMODS.Enhancement{
     key = 'your_custom_seal'
     giga_data = {
@@ -73,7 +73,7 @@ SMODS.Enhancement{
     ...
 ```
 Usage :
-```
+```lua
 ...:set_seal(G.P_SEALS[selected_card:get_seal()].giga_data.seal_upgrade, true)
 ```
 
