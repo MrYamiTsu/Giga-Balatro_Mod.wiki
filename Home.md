@@ -19,6 +19,7 @@ SMODS.Enhancement{
     giga_data = {
         is_upgraded = True/False --if its false, just don't use this field
     }
+    ...
 ```
 Usage :
 ```
@@ -35,3 +36,22 @@ end
 Notes:
 
 Your code should always check if giga_data exists before using it.
+
+### `enh_upgrade`
+_String_
+
+Stores the key of the upgrade of the enhancement.
+
+Implementation :
+```
+SMODS.Enhancement{
+    key = 'your_custom_enhancement'
+    giga_data = {
+        enh_upgrade = 'key_of_what_it_can_be_upgraded'
+    }
+    ...
+```
+Usage :
+````
+...:set_ability(G.P_CENTERS[selected_card.config.center_key].giga_data.enh_upgrade)
+```
