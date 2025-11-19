@@ -7,6 +7,7 @@ These fields allow cards, Jokers, enhancements, and seals to interact with Giga-
 
 Below is a simple breakdown of each field and how to use it in your mod.
 
+
 ### `is_upgraded`
 _Boolean_
 
@@ -37,10 +38,11 @@ Notes:
 
 Your code should always check if giga_data exists before using it.
 
+
 ### `enh_upgrade`
 _String_
 
-Stores the key of the upgrade of the enhancement.
+Stores the key for the enhancement’s upgrade.
 
 Implementation :
 ```
@@ -52,4 +54,12 @@ SMODS.Enhancement{
     ...
 ```
 Usage :
-`...:set_ability(G.P_CENTERS[selected_card.config.center_key].giga_data.enh_upgrade)`
+```
+...:set_ability(G.P_CENTERS[selected_card.config.center_key].giga_data.enh_upgrade)
+```
+
+
+### `seal_upgrade`
+_String_
+
+Stores the key for the seal’s upgrade.
