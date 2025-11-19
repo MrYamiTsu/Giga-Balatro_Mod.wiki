@@ -52,6 +52,6 @@ SMODS.Enhancement{
     ...
 ```
 Usage :
-````
+```
 ...:set_ability(G.P_CENTERS[selected_card.config.center_key].giga_data.enh_upgrade)
 ```
