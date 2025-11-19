@@ -18,7 +18,7 @@ Implementation :
 SMODS.Enhancement{
     key = 'your_custom_enhancement'
     giga_data = {
-        is_upgraded = True/False --if its false, just don't use this field
+        is_upgraded = true/false --if its false, just don't use this field
     }
     ...
 ```
@@ -79,3 +79,25 @@ Usage :
 
 **Note** :
 When using it, you should set the second argument to true and place it the entire thing in an event. Doing this makes animation smooth.
+
+
+### `r_food`
+_Boolean_
+
+Field to add some consumable to the souls-like food pool
+
+
+Implementation :
+```lua
+SMODS.Consumable{
+    key = 'your_custom_consumable',
+    giga_data = {
+        r_food = true/false
+    },
+    ...
+```
+Usage :
+```lua
+local consumable = Giga.POOLS.r_food['your_value']
+SMODS.add_card({key = consumable, edition = 'e_negative'})
+```
