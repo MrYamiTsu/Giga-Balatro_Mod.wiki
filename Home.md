@@ -34,7 +34,7 @@ if card:get_seal() and G.P_SEALS[card:get_seal()].giga_data and
 end
 ```
 
-Notes :
+**Notes** :
 Your code should always check if giga_data exists before using it.
 
 
@@ -77,5 +77,5 @@ Usage :
 ...:set_seal(G.P_SEALS[selected_card:get_seal()].giga_data.seal_upgrade, true)
 ```
 
-Note :
+**Note** :
 When using it, you should set the second argument to true and place it the entire thing in an event. Doing this makes animation smooth.
