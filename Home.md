@@ -78,13 +78,13 @@ Usage :
 ```
 
 **Note** :
-When using it, you should set the second argument to true and place it the entire thing in an event. Doing this makes animation smooth.
+When using it, you should set the second argument to true and place the code thing in an Event. Doing this makes animation smooth.
 
 
 ### `r_food`
 _Boolean_
 
-Field to add some consumable to the souls-like food pool
+Field to add some consumable to the soul-like food pool
 
 
 Implementation :
