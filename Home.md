@@ -86,7 +86,6 @@ _Boolean_
 
 Field to add some consumable to the voucher-like food pool
 
-
 Implementation :
 ```lua
 SMODS.Consumable{
@@ -101,3 +100,22 @@ Usage :
 local consumable = Giga.POOLS.r_food['your_value']
 SMODS.add_card({key = consumable, edition = 'e_negative'})
 ```
+
+
+### `uncopiable`
+_boolean_
+
+Field that make a consumable uncopiable
+
+Implementation :
+```lua
+SMODS.Consumable{
+    key = 'your_custom_consumable',
+    giga_data = {
+        uncopiable = true/false
+    },
+    ...
+```
+
+**Note** :
+You should always use this field when using `r_food` field
