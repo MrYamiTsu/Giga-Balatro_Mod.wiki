@@ -84,7 +84,7 @@ When using it, you should set the second argument to true and place the code thi
 ### `r_food`
 _Boolean_
 
-Field to add some consumable to the soul-like food pool
+Field to add some consumable to the voucher-like food pool
 
 
 Implementation :
