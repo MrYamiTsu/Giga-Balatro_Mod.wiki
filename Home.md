@@ -102,7 +102,7 @@ SMODS.add_card({key = consumable, edition = 'e_negative'})
 ```
 
 
-### `uncopiable` *in development
+### `uncopiable`
 _Boolean_
 
 Field that make a consumable uncopiable
