@@ -18,7 +18,7 @@ Implementation :
 SMODS.Enhancement{
     key = 'your_custom_enhancement'
     giga_data = {
-        is_upgraded = true/false --if its false, just don't use this field
+        is_upgraded = true/false
     }
     ...
 ```
