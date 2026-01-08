@@ -90,6 +90,7 @@ Implementation :
 ```lua
 SMODS.Consumable{
     key = 'your_custom_consumable',
+    set = 'Giga_Food',
     giga_data = {
         r_food = true/false
     },
@@ -142,3 +143,23 @@ SMODS.Joker{
 
 **Note** :
 This field is commonly use to create Mega-Legendary Jokers
+
+
+### `astral_variant`
+_String_
+
+Field that register the Astral variant of a Planet.
+
+Implementation :
+```lua
+SMODS.Consumeable{
+    key = 'your_custom_planet',
+    set = 'Planet',
+    giga_data = {
+        astral_variant = 'your_astral_planet_key'
+    },
+    ...
+```
+
+**Note** :
+This field should alway refer to an Astral Planet
