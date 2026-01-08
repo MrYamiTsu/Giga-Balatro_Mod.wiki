@@ -78,7 +78,7 @@ Usage :
 ```
 
 **Note** :
-When using it, you should set the second argument to true and place the code thing in an Event. Doing this makes animation smooth.
+When using it, you should set the second argument to true and place the block of code in an Event. Doing this makes animation smooth.
 
 
 ### `r_food`
