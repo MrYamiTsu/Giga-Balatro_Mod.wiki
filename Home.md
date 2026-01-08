@@ -152,7 +152,7 @@ Field that register the Astral variant of a Planet.
 
 Implementation :
 ```lua
-SMODS.Consumeable{
+SMODS.Consumable{
     key = 'your_custom_planet',
     set = 'Planet',
     giga_data = {
