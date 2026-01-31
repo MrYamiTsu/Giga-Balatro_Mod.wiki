@@ -6,6 +6,7 @@
 These fields allow Jokers, enhancements, and seals to interact with Giga-specific functionnality.
 
 Below is a simple breakdown of each field and how to use it in your mod.
+***
 
 
 ### `is_upgraded`
@@ -36,7 +37,7 @@ end
 
 **Notes** :
 Your code should always check if giga_data exists before using it.
-
+***
 
 ### `enh_upgrade`
 _String_
@@ -56,7 +57,7 @@ Usage :
 ```lua
 ...:set_ability(G.P_CENTERS[selected_card.config.center_key].giga_data.enh_upgrade)
 ```
-
+***
 
 ### `seal_upgrade`
 _String_
@@ -79,7 +80,7 @@ Usage :
 
 **Note** :
 When using it, you should set the second argument to true and place the block of code in an Event. Doing this makes animation smooth.
-
+***
 
 ### `r_food`
 _Boolean_
@@ -101,7 +102,7 @@ Usage :
 local consumable = Giga.POOLS.r_food['your_value']
 SMODS.add_card({key = consumable, edition = 'e_negative'})
 ```
-
+***
 
 ### `uncopiable`
 _Boolean_
@@ -120,7 +121,7 @@ SMODS.Consumable{
 
 **Note** :
 You should always use this field when using `r_food` field
-
+***
 
 ### `merge_materials`
 _Table_ of _String_
@@ -143,7 +144,7 @@ SMODS.Joker{
 
 **Note** :
 This field is commonly use to create Mega-Legendary Jokers
-
+***
 
 ### `astral_variant`
 _String_
