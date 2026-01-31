@@ -100,7 +100,7 @@ SMODS.Consumable{
 Usage :
 ```lua
 local consumable = Giga.POOLS.r_food['your_value']
-SMODS.add_card({key = consumable, edition = 'e_negative'})
+SMODS.add_card({key = consumable})
 ```
 ***
 
